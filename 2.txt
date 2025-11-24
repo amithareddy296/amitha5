@@ -1,0 +1,7 @@
+CEO: Thomas Dohmke (15 Nov 2021–)
+Founders: Chris Wanstrath, Tom Preston-Werner, Scott Chacon, P. J. Hyett
+Founded: February 2008, San Francisco, California, United States
+Headquarters: San Francisco, California, United States
+Employees: 5,595
+Parent: Microsoft (2018–present)
+Users: 150 million (as of May 2025)
